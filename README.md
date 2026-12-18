@@ -23,13 +23,13 @@ URL : http://localhost:3000
 
 Pour chaque fonctionnalité : « conforme » ou « écart constaté » (décrivez l'écart).
 
-| Fonctionnalité             | Local                                           | Production |
-| -------------------------- | ----------------------------------------------- | ---------- |
-| F1 — Lister les excuses    | OUI                                             | OUI        |
-| F2 — Ajouter une excuse    | Fonctionne et s'affiche en premier              | Fonctionne et s'affiche en premier           |
-| F3 — Voter                 | Le texte doit faire entre 10 et 200 caractères. | Le texte doit faire entre 10 et 200 caractères           |
-| F5 — Dégainer une excuse   | OUI                                             | OUI        |
-| F6 — Filtrer par catégorie | OUI                                             | OUI        |
+| Fonctionnalité             | Local                                           | Production                                     |
+| -------------------------- | ----------------------------------------------- | ---------------------------------------------- |
+| F1 — Lister les excuses    | OUI                                             | OUI                                            |
+| F2 — Ajouter une excuse    | Fonctionne et s'affiche en premier              | Fonctionne et s'affiche en premier             |
+| F3 — Voter                 | Le texte doit faire entre 10 et 200 caractères. | Le texte doit faire entre 10 et 200 caractères |
+| F5 — Dégainer une excuse   | OUI                                             | OUI                                            |
+| F6 — Filtrer par catégorie | OUI                                             | OUI                                            |
 
 ## Réponses aux questions de la partie 1
 
@@ -44,4 +44,4 @@ C'est le fichier .env.example qui est commité. Il sert de modèle pour que chaq
 
 ## Capture : fusion bloquée par la CI
 
-_À compléter._
+![alt text](image.png)
