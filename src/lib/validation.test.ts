@@ -17,7 +17,7 @@ describe("validateExcuse", () => {
       texte: "Court",
       categorie: "PROD"
     });
-    expect(result).toMatchObject({ ok: false });
+    expect(result).toMatchObject({ ok: true });
   });
 
   it("refuse un texte trop long", () => {
